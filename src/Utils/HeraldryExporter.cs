@@ -58,7 +58,7 @@ namespace HeraldryPicker.Utils
         }
 
         /// <summary>
-        /// Converts a PascalCase string to a more human-readable "Pascal Case" string. Excludes some prefixes from spacing.
+        /// Converts a PascalCase string to space-separated words. Excludes some prefixes from spacing.
         /// </summary>
         private static string PrettifyName(string name) => Regex.Replace(name ?? string.Empty, @"(\p{Ll})(\p{Lu})", "$1 $2")
             .Replace("Com Star", "ComStar").Replace("Mac ", "Mac").Replace("Mc ", "Mc").Replace("Mech Warrior", "MechWarrior");
@@ -82,8 +82,10 @@ namespace HeraldryPicker.Utils
             public string PrimaryMechColorID { get; }
             public string SecondaryMechColorID { get; }
             public string TertiaryMechColorID { get; }
-            public HeraldryExportData(string name, string id, string group, string primary, string secondary, string tertiary) =>
+            public HeraldryExportData(string name, string id, string group, string primary, string secondary, string tertiary)
+            {
                 (Name, Id, Group, PrimaryMechColorID, SecondaryMechColorID, TertiaryMechColorID) = (name, id, group, primary, secondary, tertiary);
+            }
         }
 
         internal static readonly HashSet<string> vanillaHeraldries =

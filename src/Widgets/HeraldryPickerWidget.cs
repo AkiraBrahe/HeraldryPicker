@@ -24,7 +24,7 @@ namespace HeraldryPicker.Widgets
         private DataManager dataManager;
         private UnityAction<HeraldryDef> heraldrySelectedCB;
         private List<HeraldryDef> allHeraldryDefs = [];
-        private List<HeraldryPickerElement> allHeraldryElements = [];
+        private readonly List<HeraldryPickerElement> allHeraldryElements = [];
         private HeraldryDef selectedHeraldry;
         private HeraldryPickerElement selectedElement;
         private string initialSelectedHeraldryID;

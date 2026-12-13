@@ -111,14 +111,14 @@ namespace HeraldryPicker
     /// </summary>
     public static class FactionGroupManager
     {
-        private static Dictionary<string, string> FactionGroups = new(StringComparer.OrdinalIgnoreCase);
+        private static Dictionary<string, string> FactionGroups = [with(StringComparer.OrdinalIgnoreCase)];
         public static bool IsCustomFilterActive => FactionGroups.Values.Distinct().Count() > 1;
 
         private const string DefaultGroup = "Other";
 
         public static void SetGroups(Dictionary<string, string> groupMappings)
         {
-            FactionGroups = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+            FactionGroups = [with(StringComparer.OrdinalIgnoreCase)];
             foreach (var kvp in groupMappings)
             {
                 if (string.IsNullOrEmpty(kvp.Key)) continue;
