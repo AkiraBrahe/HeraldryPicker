@@ -209,19 +209,9 @@ namespace HeraldryPicker.Widgets
         {
             foreach (var element in allHeraldryElements)
             {
-                if (filterType.Equals("All"))
+                if (filterType.Equals("All", StringComparison.OrdinalIgnoreCase))
                 {
                     element.gameObject.SetActive(true);
-                }
-                else if (filterType.Equals("Vanilla"))
-                {
-                    bool isVanilla = FactionGroupManager.GetGroupForHeraldry(element.heraldryDef.Description.Id).Equals("Vanilla");
-                    element.gameObject.SetActive(isVanilla);
-                }
-                else if (filterType.Equals("Modded"))
-                {
-                    bool isVanilla = FactionGroupManager.GetGroupForHeraldry(element.heraldryDef.Description.Id).Equals("Vanilla");
-                    element.gameObject.SetActive(!isVanilla);
                 }
                 else
                 {

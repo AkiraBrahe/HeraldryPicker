@@ -81,7 +81,7 @@ namespace HeraldryPicker.Features
         private static readonly Dictionary<HeraldryColorPickerWidget, Coroutine> runningCoroutines = [];
 
         /// <summary>
-        /// Sets the data for the color picker widget and starts a coroutine to reset the color options after a delay.
+        /// Sets the data for the color picker and starts a coroutine to reset its color options after a delay.
         /// </summary>
         /// <remarks>
         /// Same logic as the original SetData(), but tracks running coroutines to ensure that only one is active at a time so that the color options are reset correctly.
@@ -104,7 +104,7 @@ namespace HeraldryPicker.Features
         }
 
         /// <summary>
-        /// Resets the color options of the color picker widget after a delay.
+        /// Resets the color options of the color picker after a delay.
         /// </summary>
         /// <remarks>
         /// Same logic as the original ResetColorOptions(), but static so it can be called from outside the class.
