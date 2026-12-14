@@ -5,7 +5,7 @@ using HeraldryPicker.Features;
 namespace HeraldryPicker.Patches
 {
     /// <summary>
-    /// Shows the color name on both the header and each swatch of the color selectors.
+    /// Shows the color ID on both the header and each swatch of the color selectors.
     /// </summary>
     [HarmonyPatch(typeof(HorizontalScrollSelectorColor), "SetColor")]
     public static class HorizontalScrollSelectorColor_SetColor
@@ -14,7 +14,7 @@ namespace HeraldryPicker.Patches
         public static void Postfix(HorizontalScrollSelectorColor __instance, int index, ColorSwatch option)
         {
             ColorIDHelper.SetColorHeaderName(__instance, index, option);
-            if (Main.Settings.ShowColorNameOnEachSwatch)
+            if (Main.Settings.ShowColorIdsOnSwatches)
                 ColorIDHelper.SetColorSwatchName(__instance, index, option);
         }
     }

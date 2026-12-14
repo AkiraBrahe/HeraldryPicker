@@ -73,7 +73,7 @@ namespace HeraldryPicker.Widgets
                     allHeraldryDefs.Add(def);
                 }
             }
-            allHeraldryDefs = Main.Settings.GroupHeraldryByFaction
+            allHeraldryDefs = Main.Settings.SortHeraldriesByFactionGroup
                 ? [.. allHeraldryDefs
                     .OrderBy(def => FactionGroupManager.GetGroupForHeraldry(def.Description.Id))
                     .ThenBy(def => FactionGroupManager.GetGroupForHeraldry(def.Description.Id)

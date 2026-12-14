@@ -1,0 +1,48 @@
+{
+  "displayName": "Heraldry Picker",
+  "settingsFile": "mod.json",
+  "settingsFormat": "mod.json",
+  "jsonRootPath": "Settings",
+  "options": [
+    {
+      "key": "ShowColorIdsOnSwatches",
+      "label": "Show Color IDs on Swatches",
+      "tooltip": "Show each color's ID on its swatch in the color selector.\n<i>Note: This is useful for modders who want to know the color IDs for creating new heraldries.</i>",
+      "section": "General",
+      "type": "bool",
+      "default": true,
+      "applyMode": "nextLoad",
+      "reflectType": "HeraldryPicker.Main",
+      "reflectMember": "Settings.ShowColorIdsOnSwatches"
+    },
+    {
+      "key": "ShowHeraldryFilterDropdown",
+      "label": "Show Heraldry Filter Dropdown",
+      "tooltip": "Add a dropdown to filter heraldries by group. The available groups depend on the selected filter group below.",
+      "section": "General",
+      "type": "bool",
+      "default": true,
+      "applyMode": "restart"
+    },
+    {
+      "key": "HeraldryFilterGroup",
+      "label": "Heraldry Filter Group",
+      "tooltip": "Choose the group mapping used by the filter.\n• 'Default' uses the built-in Vanilla/Modded grouping.\n• 'BEX' uses the included BEX grouping, which regroups heraldries by their associated faction.",
+      "section": "General",
+      "type": "string",
+      "default": "Default",
+      "applyMode": "restart"
+    },
+    {
+      "key": "SortHeraldriesByFactionGroup",
+      "label": "Sort Heraldries by Faction Group",
+      "tooltip": "Sort heraldries by their assigned group, then by name. When disabled, sort alphabetically by heraldry name.",
+      "section": "General",
+      "type": "bool",
+      "default": true,
+      "applyMode": "nextLoad",
+      "reflectType": "HeraldryPicker.Main",
+      "reflectMember": "Settings.SortHeraldriesByFactionGroup"
+    }
+  ]
+}

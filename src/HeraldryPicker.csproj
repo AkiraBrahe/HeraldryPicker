@@ -26,6 +26,7 @@
     <ItemGroup>
       <ModFiles Include="$(TargetPath)" />
       <ModFiles Include="$(ProjectDir)..\mod.json" />
+      <ModFiles Include="$(ProjectDir)..\modoptions.json" />
       <ModFiles Include="$(ProjectDir)..\README.md" />
     </ItemGroup>
     <Copy SourceFiles="@(ModFiles)" DestinationFolder="$(ModFolder)" SkipUnchangedFiles="false" />

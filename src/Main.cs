@@ -17,10 +17,10 @@ namespace HeraldryPicker
 
         public class ModSettings
         {
-            public bool ShowColorNameOnEachSwatch { get; set; } = true;
-            public bool EnableHeraldryFiltering { get; set; } = true;
+            public bool ShowColorIdsOnSwatches { get; set; } = true;
+            public bool ShowHeraldryFilterDropdown { get; set; } = true;
             public string HeraldryFilterGroup { get; set; } = "NotSet";
-            public bool GroupHeraldryByFaction { get; set; } = false;
+            public bool SortHeraldriesByFactionGroup { get; set; } = false;
         }
 
         public static void Init(string directory, string settingsJSON)
@@ -52,9 +52,9 @@ namespace HeraldryPicker
         /// </summary>
         public static void LoadFilterGroup()
         {
-            if (!Settings.EnableHeraldryFiltering)
+            if (!Settings.ShowHeraldryFilterDropdown)
             {
-                Log.Log("Faction filtering is disabled.");
+                Log.Log("Heraldry filtering is disabled.");
                 return;
             }
 
