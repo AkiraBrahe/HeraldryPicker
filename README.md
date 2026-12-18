@@ -10,7 +10,7 @@ BattleTech mod that improves the customization screen with two key features:
 
 ## Usage
 
-1. Download the [latest release](https://github.com/AkiraBrahe/HeraldryPicker/releases/latest) and unpack it into your `Battletech\Mods` folder.
+1. Download the [latest release](https://github.com/Kierkes/HeraldryPicker/releases/latest) and unpack it into your `BattleTech\Mods` folder.
 2. On the customization screen, navigate to the crest selection menu and click on the new __Heraldries__ tab.
 3.  Within the __Heraldries__ tab:
     *   **Click** an entry to apply its full color scheme.
